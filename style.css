@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: poppins,sans-serif;
+}
+/*Header*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f1f1f1;
+}
+.logo img{
+    width: 15px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+nav ul li{
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+}
+
+/* hero section */
+.hero{
+    /*display: flex;
+    justify-content: center;
+    align-items: center;*/
+    position: relative;
+    height: 90vh;
+    background: url(image/perfume4.jpg) no-repeat center;
+    background-size: cover;
+}
+.hero-content{
+    position: absolute;
+    top: 35%;
+    left: 5%;
+    width: 60%;
+}
+.hero-content h2{
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: gray;
+}
+.hero-content p{
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: white;
+}
+.hero-content a{
+    padding: 10px 20px;
+    background-color: gray;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+}
+/* feature */
+.feature h2{
+    text-align: center;
+    margin: 20px 0;
+    font-size: 2.5em;
+    color: black;
+}
+.feature-container{
+     display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 20px;
+}
+.feature-box{
+    width: 30%;
+}
+.feature-box a{
+    display: inline-block;
+    width: 100%;
+    background-color:#aa550b;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+    border-radius: 20px;
+}
+.feature-box img{
+    width: 100%;
+    height: 500px;
+}
+/* cart section */
+.cart-section{
+    width: 80%;
+    margin: 80px auto;
+
+}
+.cart-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.cart-table th{
+    text-align: left;
+    padding: 5px 0;
+    background-color: rgb(255, 218, 240);
+    color: rgb(72, 36, 57);
+    font-size: 1.2em;
+}
+.cart-table td{
+    padding: 10px 0;
+}
+.cart-table input{
+    width: 40px;
+    height: 30px;
+    padding: 5px;
+}
+.cart-info {
+    display: flex;
+    flex-wrap: wrap;
+}
+.cart-info img{
+    width: 100px;
+    height: 100px;
+    margin-right: 10px;
+}
+/* total price */
+.total-price{
+    display: flex;
+    justify-content: flex-end;
+}
+.total-price table{
+    width: 100%;
+    max-width: 350px;
+    border-top: 2px solid rgb(251, 210, 255);
+}
+.total-price table tr{
+    height: 30px;
+}
+td:last-child, th:last-child{
+    text-align:right;
+}
+.remove8tn{
+    color: red;
+}
+/*footer*/
+footer{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px 50px;
+    background-color: #f1f1f1;
+    font-size: 18px;
+    color: #333;
+}
+footer div{
+    margin-bottom: 15px;
+}
+footer h4{
+    font-size: 1.2em;
+    margin-bottom:10px;
+}
+footer ul li{
+    list-style:none;
+    margin-bottom: 8px;
+}
+footer li a{
+    text-decoration: none;
+    color: #333;
+}
+footer i{
+    font-size: 1.5em;
+    margin-right: 10px;
+    cursor: pointer;
+}
+/* mobile responsive */
+@media(max-width:768px){
+    .feature-container{
+        flex-direction: column;
+    }
+    .feature-box{
+        width: 80%;
+        margin-bottom: 30px;
+    }
+}
